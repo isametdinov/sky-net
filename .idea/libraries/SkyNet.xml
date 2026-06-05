@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="SkyNet">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/SkyNet.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
